@@ -231,205 +231,203 @@
     <div class="absolute inset-0 bg-gradient-to-r from-[#f8f6f2] via-[#f8f6f2]/95 to-transparent z-0 pointer-events-none"></div>
     <div class="absolute inset-0 bg-gradient-to-t from-[#f8f6f2] via-transparent to-transparent z-0 pointer-events-none"></div>
 
-    <!-- Navigation -->
-    <nav class="ds-nav py-4 gs-reveal-down">
-        <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
-            <!-- Logo -->
-            <div class="flex items-center cursor-pointer group">
-                <img src="assets/images/logo-diagnostico-site-colorida.webp" alt="Diagnóstico" class="h-10 w-auto object-contain" />
+    <!-- Premium Floating Header -->
+    <div class="fixed top-5 left-0 right-0 z-50 flex justify-center px-6 pointer-events-none gs-reveal-down">
+        <nav class="pointer-events-auto w-full max-w-6xl rounded-2xl px-5 py-2.5 flex items-center justify-between transition-all duration-500" style="background:rgba(255,255,255,0.6);backdrop-filter:blur(20px) saturate(180%);-webkit-backdrop-filter:blur(20px) saturate(180%);border:1px solid rgba(255,255,255,0.5);box-shadow:0 4px 24px rgba(0,78,92,0.08),inset 0 1px 0 rgba(255,255,255,0.6);">
+            <a href="#" class="flex items-center cursor-hover shrink-0">
+                <img src="assets/images/logo-diagnostico-site-colorida.webp" alt="Diagnóstico" class="h-9 w-auto object-contain" />
+            </a>
+            <div class="hidden lg:flex items-center gap-1">
+                <a href="#" class="font-sans text-[11px] font-bold tracking-[0.12em] uppercase text-primary px-4 py-2 rounded-full bg-primary/8 transition-all cursor-hover">Início</a>
+                <a href="#" class="font-sans text-[11px] font-semibold tracking-[0.08em] uppercase text-body/80 px-4 py-2 rounded-full hover:text-primary hover:bg-primary/5 transition-all cursor-hover">A Clínica</a>
+                <a href="#" class="font-sans text-[11px] font-semibold tracking-[0.08em] uppercase text-body/80 px-4 py-2 rounded-full hover:text-primary hover:bg-primary/5 transition-all cursor-hover">Exames</a>
+                <a href="#" class="font-sans text-[11px] font-semibold tracking-[0.08em] uppercase text-body/80 px-4 py-2 rounded-full hover:text-primary hover:bg-primary/5 transition-all cursor-hover">Convênios</a>
+                <a href="#" class="font-sans text-[11px] font-semibold tracking-[0.08em] uppercase text-body/80 px-4 py-2 rounded-full hover:text-primary hover:bg-primary/5 transition-all cursor-hover">Corpo Clínico</a>
+                <a href="#" class="font-sans text-[11px] font-semibold tracking-[0.08em] uppercase text-body/80 px-4 py-2 rounded-full hover:text-primary hover:bg-primary/5 transition-all cursor-hover">Contato</a>
             </div>
-
-            <!-- Menu Links (Desktop) -->
-            <div class="hidden lg:flex items-center gap-8">
-                <a href="#" class="font-sans text-[13px] font-bold tracking-wider uppercase text-primary border-b-2 border-primary pb-1 transition-all">Início</a>
-                <a href="#" class="font-sans text-[13px] font-semibold tracking-wider uppercase text-body hover:text-primary transition-all">A Clínica</a>
-                <a href="#" class="font-sans text-[13px] font-semibold tracking-wider uppercase text-body hover:text-primary transition-all">Exames</a>
-                <a href="#" class="font-sans text-[13px] font-semibold tracking-wider uppercase text-body hover:text-primary transition-all">Convênios</a>
-                <a href="#" class="font-sans text-[13px] font-semibold tracking-wider uppercase text-body hover:text-primary transition-all">Corpo Clínico</a>
-                <a href="#" class="font-sans text-[13px] font-semibold tracking-wider uppercase text-body hover:text-primary transition-all">Contato</a>
+            <div class="hidden md:flex items-center gap-3">
+                <a href="https://www.instagram.com/clinicadiagnosticotaguatinga/" target="_blank" class="cursor-hover w-8 h-8 rounded-full bg-primary/5 border border-primary/10 flex items-center justify-center text-body/60 hover:text-primary hover:bg-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <iconify-icon icon="mdi:instagram" width="16"></iconify-icon>
+                </a>
+                <a href="https://www.facebook.com/ClinicaDiagnosticodeImagem" target="_blank" class="cursor-hover w-8 h-8 rounded-full bg-primary/5 border border-primary/10 flex items-center justify-center text-body/60 hover:text-primary hover:bg-primary/10 hover:border-primary/30 transition-all duration-300">
+                    <iconify-icon icon="mdi:facebook" width="16"></iconify-icon>
+                </a>
+                <div class="w-px h-5 bg-primary/10 mx-1"></div>
+                <div class="flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-lime/10 border border-lime/20">
+                    <span class="relative flex h-1.5 w-1.5"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-lime opacity-75"></span><span class="relative inline-flex rounded-full h-1.5 w-1.5 bg-lime"></span></span>
+                    <span class="text-[9px] font-bold uppercase tracking-[0.15em] text-dark/70">Aberto agora</span>
+                </div>
+                <a href="https://wa.me/5561996763522" target="_blank" class="cursor-hover relative overflow-hidden bg-gradient-to-r from-dark to-primary text-white font-bold uppercase tracking-[0.12em] text-[10px] px-5 py-2 rounded-xl shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 group">
+                    <span class="absolute inset-0 bg-white/15 translate-y-full group-hover:translate-y-0 transition-transform duration-300"></span>
+                    <span class="relative z-10 flex items-center gap-1.5"><iconify-icon icon="solar:calendar-add-bold-duotone" width="13"></iconify-icon>Agendar</span>
+                </a>
             </div>
-
-            <!-- CTA & Contacts (Desktop) -->
-            <div class="hidden md:flex items-center gap-6">
-
-                <button class="shimmer-button bg-gradient-to-r from-dark to-primary text-white font-bold uppercase tracking-widest text-xs px-6 py-3 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-0.5 transition-all duration-300">
-                    Agendamento
-                </button>
-            </div>
-
-            <!-- Mobile Menu Toggle -->
-            <button class="lg:hidden text-dark p-2">
-                <iconify-icon icon="solar:hamburger-menu-outline" width="28"></iconify-icon>
-            </button>
-        </div>
-    </nav>
-
-    <!-- Top Contact Bar (Discreet) -->
-    <div class="absolute top-0 w-full pt-20 z-10 pointer-events-none hidden md:block">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center opacity-70">
-            <div class="flex gap-4 text-[11px] font-medium text-body pointer-events-auto">
-                <a href="#" class="flex items-center gap-1.5 hover:text-primary transition-colors"><iconify-icon icon="solar:map-point-bold-duotone" class="text-primary"></iconify-icon> CNC 1 LT 10/11 Taguatinga Norte</a>
-                <a href="#" class="flex items-center gap-1.5 hover:text-primary transition-colors"><iconify-icon icon="solar:letter-bold-duotone" class="text-primary"></iconify-icon> contato@diagnostico.com.br</a>
-            </div>
-            <div class="flex gap-4 text-[11px] font-medium text-body pointer-events-auto">
-
-                <div class="flex items-center gap-1.5"><iconify-icon icon="solar:clock-circle-bold-duotone" class="text-primary"></iconify-icon> Seg a Sex: 07h às 23h</div>
-            </div>
-        </div>
+            <button class="lg:hidden text-dark p-2 cursor-hover"><iconify-icon icon="solar:hamburger-menu-outline" width="22"></iconify-icon></button>
+        </nav>
     </div>
 
     <!-- HERO SECTION -->
-    <main class="relative min-h-screen flex items-center pt-32 pb-20 overflow-hidden z-10">
+    <main class="relative flex items-start pt-16 pb-12 overflow-hidden z-10">
+        <!-- Tech HUD Elements to fill 'empty' top space -->
+        <div class="absolute top-0 left-0 w-full h-40 pointer-events-none overflow-hidden opacity-40 z-0">
+            <div class="absolute top-10 left-10 w-[300px] h-px bg-gradient-to-r from-transparent via-primary/20 to-transparent"></div>
+            <div class="absolute top-14 left-20 text-[7px] font-mono uppercase tracking-widest text-primary/30">System Diagnostic Status: 0x44FF2</div>
+            <div class="absolute top-20 right-40 w-[200px] h-px bg-gradient-to-l from-transparent via-accent/20 to-transparent"></div>
+            <div class="absolute top-24 right-44 text-[7px] font-mono uppercase tracking-widest text-accent/30">Neural Engine Link: Active</div>
+        </div>
         <div class="max-w-7xl mx-auto px-6 w-full">
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-8 items-center">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-4 items-center">
                 
-                <!-- Left Content: Texts & CTAs -->
-                <div class="lg:col-span-7 flex flex-col items-start text-left z-20">
-                    
+                <!-- Left Content -->
+                <div class="lg:col-span-7 flex flex-col items-start text-left z-20 relative pt-8">
+                    <div class="absolute -left-16 -top-16 w-80 h-80 bg-primary/5 rounded-full blur-3xl z-[-1]"></div>
+
                     <!-- Badge -->
-                    <div class="gs-reveal-up inline-flex items-center gap-3 px-4 py-2 rounded-full glass-panel text-[11px] font-bold uppercase tracking-widest text-dark mb-6 shadow-sm border border-primary/20">
-                        <span class="relative flex h-2.5 w-2.5">
-                            <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span>
-                            <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-primary"></span>
-                        </span>
-                        Referência em diagnóstico por imagem desde 1972
+                    <div class="gs-reveal-up inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass-panel text-[10px] font-bold uppercase tracking-[0.2em] text-dark mb-6 shadow-sm border border-primary/15">
+                        <span class="relative flex h-2 w-2"><span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-accent opacity-75"></span><span class="relative inline-flex rounded-full h-2 w-2 bg-primary"></span></span>
+                        Referência desde 1972
                     </div>
                     
                     <!-- Headline -->
-                    <h1 class="gs-reveal-up font-heading tracking-tight text-[2.75rem] sm:text-[3.5rem] lg:text-[4.2rem] leading-[1.05] text-dark mb-6 drop-shadow-sm">
-                        Precisão em imagens <br class="hidden xl:block"/>
-                        médicas para diagnósticos <br class="hidden xl:block"/>
-                        <span class="text-gradient font-bold">mais seguros.</span>
+                    <h1 class="gs-reveal-up font-heading tracking-tight text-[2.8rem] sm:text-[3.6rem] lg:text-[4.2rem] leading-[1.05] text-dark mb-6">
+                        <span class="block">Diagnóstico</span>
+                        <span class="block text-gradient font-extrabold">por imagem.</span>
                     </h1>
                     
                     <!-- Subheadline -->
-                    <p class="gs-reveal-up text-lg text-body font-sans leading-relaxed max-w-xl mb-10">
-                        Há mais de <strong class="text-primary font-semibold">51 anos</strong>, a Diagnóstico une tecnologia avançada, corpo clínico experiente e atendimento humanizado para cuidar da sua saúde com excelência no Centro-Oeste.
-                    </p>
-
-                    <!-- Quick Info / CTAs (Moved to interactive cards below) -->
-                </div>
-
-                <!-- Right Content: Hero Image & Cards -->
-                <div class="lg:col-span-5 relative flex justify-center lg:justify-end mt-16 lg:mt-0 z-20">
-                    
-                    <!-- Glow & Backdrops -->
-                    <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[300px] sm:w-[450px] h-[300px] sm:h-[450px] radial-glow rounded-full z-0"></div>
-                    
-                    <!-- Decorative Circles -->
-                    <div class="gs-scale-in absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[280px] sm:w-[400px] h-[280px] sm:h-[400px] rounded-full border border-primary/20 z-0"></div>
-                    <div class="gs-scale-in absolute top-1/2 left-1/2 -translate-x-[45%] -translate-y-[45%] w-[320px] sm:w-[480px] h-[320px] sm:h-[480px] rounded-full border border-accent/10 z-0 rotate-12" style="animation-delay: 0.2s;"></div>
-
-                    <!-- Main Image with Smooth Bottom Fade -->
-                    <div class="relative z-10 gs-image-reveal" style="mask-image: linear-gradient(to top, transparent 0%, black 15%); -webkit-mask-image: linear-gradient(to top, transparent 0%, black 15%);">
-                        <img src="assets/images/Dr.Ranon.png" alt="Dr. Ranon - Especialista Diagnóstico" class="w-[280px] sm:w-[400px] lg:w-[450px] object-contain drop-shadow-[0_20px_40px_rgba(0,78,92,0.15)] filter saturate-105" />
+                    <div class="gs-reveal-up flex gap-5 items-stretch mb-8">
+                        <div class="w-[3px] bg-gradient-to-b from-primary via-accent to-transparent rounded-full shrink-0"></div>
+                        <p class="text-base text-body font-sans leading-relaxed max-w-md">
+                            Há mais de <strong class="text-dark font-semibold">51 anos</strong>, unimos tecnologia avançada, corpo clínico experiente e atendimento humanizado para cuidar da sua saúde com <strong class="text-primary font-semibold">excelência</strong>.
+                        </p>
                     </div>
 
-                    <!-- Floating Glass Cards -->
-                    <!-- Card 1 -->
-                    <div class="absolute top-4 -left-2 sm:-left-12 glass-panel p-4 rounded-2xl animate-float z-20 shadow-[0_15px_40px_rgba(0,78,92,0.1)] border-white/80 w-52 hidden sm:flex flex-col gap-2 gs-card-reveal">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-primary/15 flex items-center justify-center text-primary">
-                                <iconify-icon icon="solar:history-bold-duotone" width="22"></iconify-icon>
-                            </div>
-                            <div>
-                                <div class="font-heading font-bold text-dark text-sm leading-tight">51 anos de</div>
-                                <div class="text-[10px] uppercase font-bold text-primary tracking-wider">Tradição e Cuidado</div>
-                            </div>
+                    <!-- Stats Row -->
+                    <div class="gs-reveal-up flex gap-8 mb-6">
+                        <div>
+                            <div class="font-heading text-2xl font-bold text-dark">51+</div>
+                            <div class="text-[9px] font-bold uppercase tracking-[0.15em] text-primary mt-0.5">Anos</div>
+                        </div>
+                        <div class="w-px bg-primary/15"></div>
+                        <div>
+                            <div class="font-heading text-2xl font-bold text-dark">+40</div>
+                            <div class="text-[9px] font-bold uppercase tracking-[0.15em] text-primary mt-0.5">Especialistas</div>
+                        </div>
+                        <div class="w-px bg-primary/15"></div>
+                        <div>
+                            <div class="font-heading text-2xl font-bold text-dark">100k+</div>
+                            <div class="text-[9px] font-bold uppercase tracking-[0.15em] text-primary mt-0.5">Pacientes</div>
                         </div>
                     </div>
 
-                    <!-- Card 2 -->
-                    <div class="absolute bottom-44 -right-2 sm:-right-8 glass-dark p-4 rounded-2xl animate-float-delayed z-20 shadow-[0_15px_40px_rgba(0,78,92,0.2)] w-56 hidden sm:flex flex-col gap-2 gs-card-reveal">
-                        <div class="flex items-center gap-3">
-                            <div class="w-10 h-10 rounded-xl bg-white/10 flex items-center justify-center text-accent border border-white/10">
-                                <iconify-icon icon="solar:health-bold-duotone" width="22"></iconify-icon>
+                    <!-- Service Cards Inline (Reduced Size, Back under Subtitle) -->
+                    <div class="gs-reveal-up grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 w-full max-w-3xl mt-6">
+                        <!-- Card 1: Resultados -->
+                        <a href="https://pixeon.clickvita.com.br/#/instituicao/DRRANON" target="_blank" class="glass-panel p-4 rounded-2xl group cursor-hover hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,142,168,0.2)] transition-all duration-400 border-white/80 block relative overflow-hidden">
+                            <div class="flex flex-col gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-primary/10 flex items-center justify-center text-primary group-hover:bg-primary group-hover:text-white transition-all duration-400 shrink-0">
+                                    <iconify-icon icon="solar:clipboard-list-bold-duotone" width="24"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-dark text-sm leading-tight mb-1">Resultados</h3>
+                                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-primary group-hover:text-accent transition-colors mt-1">Acessar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-1.5 transition-transform" width="12"></iconify-icon></span>
+                                </div>
                             </div>
-                            <div>
-                                <div class="font-heading font-bold text-white text-sm leading-tight">Responsável Clínico</div>
-                                <div class="text-[10px] uppercase font-bold text-white/70 tracking-wider">Dr. Ranon Domingues CRM-DF 2712</div>
+                        </a>
+
+                        <!-- Card 2: Agendamento -->
+                        <a href="https://wa.me/5561996763522?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20um%20exame!" target="_blank" class="bg-gradient-to-br from-primary to-accent p-4 rounded-2xl text-white group cursor-hover hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,182,214,0.3)] transition-all duration-400 block relative overflow-hidden">
+                            <div class="absolute inset-0 bg-white/0 group-hover:bg-white/10 transition-colors duration-400 z-0"></div>
+                            <div class="relative z-10 flex flex-col gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-white/20 flex items-center justify-center text-white group-hover:scale-110 transition-all duration-400 shrink-0">
+                                    <iconify-icon icon="solar:calendar-add-bold-duotone" width="24"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-white text-sm leading-tight mb-1">Agendamento</h3>
+                                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-white/80 group-hover:text-white transition-colors mt-1">Agendar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-1.5 transition-transform" width="12"></iconify-icon></span>
+                                </div>
                             </div>
+                        </a>
+
+                        <!-- Card 3: PACS -->
+                        <a href="https://ranon-login.pixeonkorus.com/" target="_blank" class="glass-panel p-4 rounded-2xl group cursor-hover hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,142,168,0.2)] transition-all duration-400 border-white/80 block relative overflow-hidden">
+                            <div class="flex flex-col gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-white shadow-[0_4px_12px_rgba(0,0,0,0.05)] flex items-center justify-center group-hover:scale-110 transition-all duration-400 border border-black/5 p-2 shrink-0">
+                                    <img src="assets/images/pixeon_logo.png" alt="PACS" class="w-full h-full object-contain" />
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-dark text-sm leading-tight mb-1">PACS</h3>
+                                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-primary group-hover:text-accent transition-colors mt-1">Acessar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-1.5 transition-transform" width="12"></iconify-icon></span>
+                                </div>
+                            </div>
+                        </a>
+
+                        <!-- Card 4: Convênios -->
+                        <a href="#" class="glass-dark p-4 rounded-2xl group cursor-hover hover:-translate-y-2 hover:shadow-[0_20px_40px_rgba(0,78,92,0.3)] transition-all duration-400 block relative overflow-hidden">
+                            <div class="absolute -right-6 -top-6 w-24 h-24 bg-accent/20 rounded-full blur-2xl group-hover:bg-accent/40 transition-all z-0"></div>
+                            <div class="relative z-10 flex flex-col gap-3">
+                                <div class="w-12 h-12 rounded-2xl bg-white/10 flex items-center justify-center text-white group-hover:scale-110 transition-all duration-400 border border-white/10 shrink-0">
+                                    <iconify-icon icon="solar:verified-check-bold-duotone" width="24"></iconify-icon>
+                                </div>
+                                <div>
+                                    <h3 class="font-heading font-bold text-white text-sm leading-tight mb-1">Convênios</h3>
+                                    <span class="inline-flex items-center gap-1.5 text-[10px] font-bold uppercase tracking-widest text-accent group-hover:text-white transition-colors mt-1">Pesquisar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-1.5 transition-transform" width="12"></iconify-icon></span>
+                                </div>
+                            </div>
+                        </a>
+                    </div>
+                </div> <!-- Fechamento da Left Content (col-span-7) -->
+
+                <!-- Right Content: Doctor with Backdrop -->
+                <div class="lg:col-span-5 relative flex justify-center mt-12 lg:mt-0 z-20">
+                    
+                    <!-- Dark Circular Backdrop (Design System Pattern) -->
+                    <div class="gs-scale-in absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[48%] w-[340px] h-[340px] lg:w-[440px] lg:h-[440px] bg-dark rounded-full opacity-90 shadow-[0_0_80px_rgba(0,78,92,0.4)] z-0"></div>
+                    
+                    <!-- Decorative Rings -->
+                    <div class="gs-scale-in absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-[48%] w-[370px] h-[370px] lg:w-[470px] lg:h-[470px] border border-primary/30 rounded-full z-0 animate-[spin_50s_linear_infinite]"></div>
+                    <div class="gs-scale-in absolute top-1/2 left-1/2 -translate-x-[48%] -translate-y-[46%] w-[380px] h-[380px] lg:w-[490px] lg:h-[490px] border border-accent/15 rounded-full z-0 rotate-12 animate-[spin_70s_linear_infinite_reverse]">
+                        <div class="absolute top-0 left-1/2 w-2 h-2 bg-accent rounded-full shadow-[0_0_10px_rgba(0,182,214,0.8)]"></div>
+                    </div>
+
+                    <!-- Doctor Image (BIGGER) -->
+                    <div class="relative z-10 gs-image-reveal" style="mask-image: linear-gradient(to top, transparent 2%, black 18%); -webkit-mask-image: linear-gradient(to top, transparent 2%, black 18%);">
+                        <img src="assets/images/Dr.Ranon.png" alt="Dr. Ranon - Especialista Diagnóstico" class="w-[340px] sm:w-[420px] lg:w-[550px] object-contain drop-shadow-[0_20px_50px_rgba(0,78,92,0.5)] filter saturate-[1.05]" />
+                    </div>
+
+                    <!-- Floating Badges -->
+                    <div class="absolute top-8 -left-4 lg:left-0 glass-panel p-3 rounded-2xl animate-float z-20 shadow-[0_10px_30px_rgba(0,78,92,0.12)] border-white/60 flex items-center gap-2.5 gs-card-reveal">
+                        <div class="w-9 h-9 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+                            <iconify-icon icon="solar:shield-check-bold-duotone" width="20"></iconify-icon>
+                        </div>
+                        <div>
+                            <div class="text-[9px] uppercase font-bold text-primary tracking-widest">Tecnologia</div>
+                            <div class="font-heading font-extrabold text-dark text-xs">Avançada</div>
                         </div>
                     </div>
 
-                    <!-- Small Element -->
-                    <div class="absolute top-1/2 -right-4 sm:-right-6 glass-panel p-3 rounded-full animate-float z-20 shadow-[0_10px_30px_rgba(0,142,168,0.1)] border-white/80 gs-card-reveal flex items-center justify-center" style="animation-delay: 1.5s;">
-                        <iconify-icon icon="solar:scanner-bold-duotone" width="28" class="text-accent"></iconify-icon>
+                    <div class="absolute bottom-24 lg:bottom-28 -right-4 lg:right-0 glass-dark p-5 rounded-2xl animate-float-delayed z-20 shadow-[0_20px_50px_rgba(0,78,92,0.35)] w-64 flex items-center gap-4 gs-card-reveal border-white/10 overflow-hidden group">
+                        <div class="absolute inset-0 bg-gradient-to-r from-white/0 via-white/5 to-white/0 -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+                        <div class="w-12 h-12 shrink-0 rounded-xl bg-gradient-to-br from-white/20 to-white/5 flex items-center justify-center text-accent border border-white/20 shadow-inner relative z-10">
+                            <iconify-icon icon="solar:shield-user-bold-duotone" width="24"></iconify-icon>
+                        </div>
+                        <div class="relative z-10">
+                            <div class="font-heading font-bold text-white text-sm leading-tight">Resp. Clínico</div>
+                            <div class="text-[10px] uppercase font-bold text-accent tracking-[0.1em] mt-1">Dr. Ranon Domingues</div>
+                            <div class="text-[9px] uppercase text-white/50 tracking-widest mt-0.5">CRM-DF 2712</div>
+                        </div>
+                    </div>
+
+                    <!-- Floating Icon -->
+                    <div class="absolute top-1/2 -right-2 lg:right-0 glass-panel p-2.5 rounded-full animate-float z-20 shadow-[0_8px_20px_rgba(0,142,168,0.1)] border-white/60 gs-card-reveal" style="animation-delay: 1.5s;">
+                        <iconify-icon icon="solar:heart-pulse-bold-duotone" width="22" class="text-primary"></iconify-icon>
                     </div>
                 </div>
-            </div>
+            </div> <!-- Fechamento do Grid Principal (grid-cols-12) -->
         </div>
     </main>
 
-    <!-- SERVICES CARDS SECTION -->
-    <section class="relative z-20 -mt-40 lg:-mt-60 pb-20">
-        <div class="max-w-7xl mx-auto px-6">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-                
-                <!-- Card 1: Resultados -->
-                <a href="https://pixeon.clickvita.com.br/#/instituicao/DRRANON" target="_blank" class="gs-card-reveal glass-panel p-8 rounded-[2rem] group cursor-hover hover:-translate-y-4 hover:shadow-[0_30px_60px_rgba(0,142,168,0.2)] transition-all duration-500 border-white/80 block relative overflow-hidden">
-                    <div class="absolute inset-0 bg-gradient-to-br from-white/40 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
-                    <div class="relative z-10">
-                        <div class="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all duration-500 shadow-inner group-hover:scale-110 group-hover:rotate-3">
-                            <iconify-icon icon="solar:clipboard-list-bold-duotone" width="32"></iconify-icon>
-                        </div>
-                        <h3 class="font-heading font-bold text-dark text-xl mb-3">Resultados de Exames</h3>
-                        <p class="text-body text-sm leading-relaxed mb-6 group-hover:text-dark transition-colors">Acesse seus laudos com rapidez e segurança.</p>
-                        <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary group-hover:text-accent transition-colors">
-                            Acessar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-2 transition-transform"></iconify-icon>
-                        </span>
-                    </div>
-                </a>
 
-                <!-- Card 2: Convênios -->
-                <a href="#" class="gs-card-reveal glass-dark p-8 rounded-[2rem] group cursor-hover hover:-translate-y-4 hover:shadow-[0_30px_60px_rgba(0,78,92,0.3)] transition-all duration-500 relative overflow-hidden block">
-                    <div class="absolute -right-10 -top-10 w-40 h-40 bg-accent/20 rounded-full blur-2xl group-hover:bg-accent/50 group-hover:scale-150 transition-all duration-700 z-0"></div>
-                    <div class="relative z-10">
-                        <div class="w-16 h-16 rounded-2xl bg-white/10 flex items-center justify-center text-white mb-6 group-hover:scale-110 group-hover:-rotate-3 transition-all duration-500 border border-white/10">
-                            <iconify-icon icon="solar:verified-check-bold-duotone" width="32"></iconify-icon>
-                        </div>
-                        <h3 class="font-heading font-bold text-white text-xl mb-3">Convênios</h3>
-                        <p class="text-white/70 text-sm leading-relaxed mb-6 group-hover:text-white/90 transition-colors">Verifique a rede credenciada de planos de saúde.</p>
-                        <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-accent group-hover:text-white transition-colors">
-                            Pesquisar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-2 transition-transform"></iconify-icon>
-                        </span>
-                    </div>
-                </a>
-
-                <!-- Card 3: Agendamento -->
-                <a href="https://wa.me/5561996763522?text=Ol%C3%A1%2C%20vim%20do%20site%20e%20gostaria%20de%20agendar%20um%20exame!" target="_blank" class="gs-card-reveal bg-gradient-to-br from-primary to-accent p-8 rounded-[2rem] text-white group cursor-hover hover:-translate-y-4 hover:shadow-[0_30px_60px_rgba(0,182,214,0.4)] transition-all duration-500 relative overflow-hidden block">
-                    <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PGNpcmNsZSBjeD0iMiIgY3k9IjIiIHI9IjIiIGZpbGw9IiNmZmYiIGZpbGwtb3BhY2l0eT0iMC4xIi8+PC9zdmc+')] opacity-50 group-hover:opacity-100 transition-opacity z-0"></div>
-                    <div class="absolute inset-0 bg-white/0 group-hover:bg-white/10 transition-colors duration-500 z-0"></div>
-                    <div class="relative z-10">
-                        <div class="w-16 h-16 rounded-2xl bg-white/20 flex items-center justify-center text-white mb-6 group-hover:scale-110 group-hover:rotate-3 transition-all duration-500">
-                            <iconify-icon icon="solar:calendar-add-bold-duotone" width="32"></iconify-icon>
-                        </div>
-                        <h3 class="font-heading font-bold text-white text-xl mb-3">Agendamento</h3>
-                        <p class="text-white/90 text-sm leading-relaxed mb-6 group-hover:text-white transition-colors">Marque seu exame de forma online e prática.</p>
-                        <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-white group-hover:opacity-80 transition-opacity">
-                            Agendar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-2 transition-transform"></iconify-icon>
-                        </span>
-                    </div>
-                </a>
-
-                <!-- Card 4: PACS -->
-                <a href="https://ranon-login.pixeonkorus.com/" target="_blank" class="gs-card-reveal glass-panel p-8 rounded-[2rem] group cursor-hover hover:-translate-y-4 hover:shadow-[0_30px_60px_rgba(0,142,168,0.2)] transition-all duration-500 border-white/80 block relative overflow-hidden">
-                    <div class="absolute inset-0 bg-gradient-to-tr from-transparent to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-500 z-0"></div>
-                    <div class="relative z-10">
-                        <div class="w-16 h-16 rounded-2xl bg-white shadow-[0_4px_15px_rgba(0,0,0,0.05)] flex items-center justify-center text-primary mb-6 group-hover:scale-110 transition-all duration-500 group-hover:-rotate-3 border border-black/5 p-3">
-                            <img src="assets/images/pixeon_logo.png" alt="Pixeon Logo" class="w-full h-full object-contain" />
-                        </div>
-                        <h3 class="font-heading font-bold text-dark text-xl mb-3">PACS</h3>
-                        <p class="text-body text-sm leading-relaxed mb-6 group-hover:text-dark transition-colors">Sistema integrado de arquivamento de imagens.</p>
-                        <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-primary group-hover:text-accent transition-colors">
-                            Acessar <iconify-icon icon="solar:arrow-right-linear" class="group-hover:translate-x-2 transition-transform"></iconify-icon>
-                        </span>
-                    </div>
-                </a>
-
-            </div>
-        </div>
-    </section>
 
     <!-- Scripts -->
     <!-- Three.js -->
@@ -594,23 +592,19 @@
             });
         };
 
-        // 3. GSAP Entry Animations
+        // 3. GSAP Entry Animations — FAST
         const initGSAPAnimations = () => {
             const tl = gsap.timeline({ defaults: { ease: "power3.out" } });
-
-            // Set initial states
-            gsap.set('.gs-reveal-down', { y: -50, opacity: 0 });
-            gsap.set('.gs-reveal-up', { y: 40, opacity: 0, filter: 'blur(5px)' });
-            gsap.set('.gs-scale-in', { scale: 0.8, opacity: 0 });
-            gsap.set('.gs-image-reveal', { scale: 0.95, opacity: 0, filter: 'blur(10px)' });
-            gsap.set('.gs-card-reveal', { y: 30, opacity: 0 });
-
-            // Start animation sequence
-            tl.to('.gs-reveal-down', { y: 0, opacity: 1, duration: 1 })
-              .to('.gs-reveal-up', { y: 0, opacity: 1, filter: 'blur(0px)', duration: 1, stagger: 0.15 }, "-=0.5")
-              .to('.gs-scale-in', { scale: 1, opacity: 1, duration: 1.5, stagger: 0.2 }, "-=1")
-              .to('.gs-image-reveal', { scale: 1, opacity: 1, filter: 'blur(0px)', duration: 1.2 }, "-=1.2")
-              .to('.gs-card-reveal', { y: 0, opacity: 1, duration: 0.8, stagger: 0.2 }, "-=0.8");
+            gsap.set('.gs-reveal-down', { y: -20, opacity: 0 });
+            gsap.set('.gs-reveal-up', { y: 20, opacity: 0 });
+            gsap.set('.gs-scale-in', { scale: 0.9, opacity: 0 });
+            gsap.set('.gs-image-reveal', { scale: 0.97, opacity: 0 });
+            gsap.set('.gs-card-reveal', { y: 15, opacity: 0 });
+            tl.to('.gs-reveal-down', { y: 0, opacity: 1, duration: 0.5 })
+              .to('.gs-reveal-up', { y: 0, opacity: 1, duration: 0.5, stagger: 0.08 }, "-=0.3")
+              .to('.gs-scale-in', { scale: 1, opacity: 1, duration: 0.6, stagger: 0.1 }, "-=0.3")
+              .to('.gs-image-reveal', { scale: 1, opacity: 1, duration: 0.6 }, "-=0.4")
+              .to('.gs-card-reveal', { y: 0, opacity: 1, duration: 0.4, stagger: 0.08 }, "-=0.3");
         };
 
         // 4. Custom Cursor
@@ -627,14 +621,11 @@
             });
         };
 
-        // Initialize all scripts when DOM is loaded
+        // Initialize immediately
         window.addEventListener('DOMContentLoaded', () => {
             initCursor();
-            // Delay heavy initialization slightly to ensure smooth parsing
-            setTimeout(() => {
-                initThreeJSBackground();
-                initGSAPAnimations();
-            }, 100);
+            initGSAPAnimations();
+            setTimeout(initThreeJSBackground, 50);
         });
 
     </script>
